@@ -1,4 +1,4 @@
-![Втира снимка] (images/SF.png)
+![Втора снимка] (images/SF.png)
 #Preparing the Camera Ready Paper for ICEST 2012 Proceeding of Papers
 Abstract – **In this paper the instructions for preparing camera ready paper for the Conference ICEST 2012 are given. The recommended, but not limited text processor is Microsoft Word 97/2000/XP/2003.**
 **The global instructions for preparing paper with any text processor are given, too.**
@@ -57,6 +57,6 @@ In this paper the instructions for preparing camera-ready paper for including in
 
 References
 1.P. Watson, K. C. Gupta, “EM-ANN Models for Microstrip Vias and Interconnects”, IEEE Trans., Microwave Theory Tech., vol. 44, no. 12, pp. 2395-2503, 1996.
-2.B. <ins>Milovanovic</ins>, Z. <ins>Stankovic</ins>, S. <ins>Ivkovic</ins and V. <ins>Stankovic</ins>, "Loaded Cylindrical Metallic Cavities Modeling using Neural Networks", TELSIKS'99, Conference Proceedings, pp.214-217, 
+2.B. <ins>Milovanovic</ins>, Z. <ins>Stankovic</ins>, S. <ins>Ivkovic</ins> and V. <ins>Stankovic</ins>, "Loaded Cylindrical Metallic Cavities Modeling using Neural Networks", TELSIKS'99, Conference Proceedings, pp.214-217, 
 <ins>Nis</ins>, Yugoslavia, 1999.
 3.S. Haykin, *Neural Networks*, New York, IEEE Press, 1994.
