@@ -22,7 +22,7 @@ The paper format must be A4 (210×297 mm2). The margins are given in Table 1.
 
 
 Page layout description
-Таблица 1:
+Table 1:
 | **Type** | **Size** |
 | :---: | :---: |
 | Top margin    | 20 mm |
@@ -49,11 +49,11 @@ Spacing of 5 mm is used between the last section or subsection number and the ne
 *E. Equation*
 Equations should be centred and <ins>labelled</ins>. The example of equations is <ins>Eq</ins>. 1:
 
-##IV.Conclusion
+## CONCLUSION
 
 In this paper the instructions for preparing camera-ready paper for including in the Proceedings of Papers of the Conference ICEST 2012 are given.
 
-##REFERENCES
+## REFERENCES
 
 References
 1.P. Watson, K. C. Gupta, “EM-ANN Models for Microstrip Vias and Interconnects”, IEEE Trans., Microwave Theory Tech., vol. 44, no. 12, pp. 2395-2503, 1996.
