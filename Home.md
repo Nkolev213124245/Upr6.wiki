@@ -12,6 +12,11 @@ The **deadline** for receipt of camera ready papers is March 12, 2012. Maximal l
 It is desired to occupy even number of pages (2 or 4 for regular and 8 or 10 for invited). Every paper should be uploaded to the conference web site http://icestconf.org both in Microsoft Word and in Adobe PDF format, i.e. 
 **two files are required for each paper**.
 
+## Math Formulas
+
+Quadratic formula:
+$$ax^2 + bx + c = 0$$
+
 ## INSTRUCTIONS FOR THE AUTHORS
 
 *A. Page Layout*
