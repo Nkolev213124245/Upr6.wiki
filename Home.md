@@ -1,18 +1,18 @@
 ![Втора снимка](images/SF.png)
-#Preparing the Camera Ready Paper for ICEST 2012 Proceeding of Papers
+# INTRODUCTION
+Preparing the Camera Ready Paper for ICEST 2012 Proceeding of Papers
 Abstract – **In this paper the instructions for preparing camera ready paper for the Conference ICEST 2012 are given. The recommended, but not limited text processor is Microsoft Word 97/2000/XP/2003.**
 **The global instructions for preparing paper with any text processor are given, too.**
 
 *Keywords* - **Camera ready paper, Proceedings of papers, ICEST 2012.**
 
-##I.INTRODUCTION
 
 In order to effect high quality of ICEST 2012 Proceeding of Papers the authors are requested to follow instructions given in this sample paper. **Use this document as a template if you are using Microsoft Word.**
 The **deadline** for receipt of camera ready papers is March 12, 2012. Maximal length of the regular papers is 4 pages, and for invited paper 10 pages. 
 It is desired to occupy even number of pages (2 or 4 for regular and 8 or 10 for invited). Every paper should be uploaded to the conference web site http://icestconf.org both in Microsoft Word and in Adobe PDF format, i.e. 
 **two files are required for each paper**.
 
-##II.INSTRUCTIONS FOR THE AUTHORS
+## INSTRUCTIONS FOR THE AUTHORS
 
 *A. Page Layout*
 
@@ -20,7 +20,7 @@ Times New Roman 10 points font should be used for normal text. Paragraphs should
 Manuscript have to be prepared in two column separated by 5 mm. Please, equalize the length of the columns on the last page. 
 The paper format must be A4 (210×297 mm2). The margins are given in Table 1.
 
-###Table I
+
 Page layout description
 
 | **Type** | **Size**|
