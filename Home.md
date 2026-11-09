@@ -22,14 +22,14 @@ The paper format must be A4 (210×297 mm2). The margins are given in Table 1.
 
 
 Page layout description
-
-| **Type** | **Size**|
-|:---:|:---:|
-| Top margin   | 20 mm |
-| Bottom margin| 34 mm |
-| Left margin  | 14 mm |
-| Right margin | 14 mm |
-| Spacing      | 5 mm  |
+Таблица 1:
+| **Type** | **Size** |
+| :---: | :---: |
+| Top margin    | 20 mm |
+| Bottom margin | 34 mm |
+| Left margin   | 14 mm |
+| Right margin  | 14 mm |
+| Spacing       | 5 mm  |
 
 *B. Title, Author and Affiliation*
 
