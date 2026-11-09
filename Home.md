@@ -1,4 +1,4 @@
-![Втора снимка] (images/SF.png)
+![Втора снимка](images/SF.png)
 #Preparing the Camera Ready Paper for ICEST 2012 Proceeding of Papers
 Abstract – **In this paper the instructions for preparing camera ready paper for the Conference ICEST 2012 are given. The recommended, but not limited text processor is Microsoft Word 97/2000/XP/2003.**
 **The global instructions for preparing paper with any text processor are given, too.**
